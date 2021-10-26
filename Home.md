@@ -6,5 +6,6 @@
 --------------------------
 [Spring Framework Documentation](wiki/Spring)
 --------------------------
- 
-https://raw.githubusercontent.com/DmitryPodkutin/faq/main/images/SpringTestClassExemple.jpg
+[PostgreSQL](wiki/PostgreSQL)
+--------------------------
+
