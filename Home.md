@@ -4,7 +4,6 @@
 --------------------------
 [FAQ по Maven](wiki/Maven)
 --------------------------
-[FAQ по Maven](Spring Framework Documentation)
+[FAQ по Maven](wiki/Spring Framework Documentation)
 --------------------------
  
-https://raw.githubusercontent.com/DmitryPodkutin/faq/main/images/SpringTestClassExemple.jpg
