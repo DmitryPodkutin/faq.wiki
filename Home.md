@@ -8,5 +8,5 @@
 --------------------------
 [PostgreSQL](wiki/PostgreSQL)
 --------------------------
-[PostgreSQL](wiki/JPA\JPQL)
+[JPA/JPQL](wiki/JPA-JPQL)
 --------------------------
