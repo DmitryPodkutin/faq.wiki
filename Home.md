@@ -10,4 +10,5 @@
 --------------------------
 [JPA/JPQL](wiki/JPA-JPQL)
 --------------------------
-[JQuery](wiki/JQuery)
+# [JQuery/Ajax](wiki/JQuery)
+--------------------------
