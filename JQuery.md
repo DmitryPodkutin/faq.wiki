@@ -1,4 +1,4 @@
-[Русская документация по API jQuery](https://jquery-docs.ru)
+[Русская документация по API jQuery/Ajax](https://jquery-docs.ru)
 
-[jQuery API Documentation](https://api.jquery.com)
+[jQuery/Ajax API Documentation](https://api.jquery.com)
 
