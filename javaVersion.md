@@ -18,6 +18,7 @@ https://sdkman.io/
 
 `$ sdk install java <id>`. (Пример - sdk install java 8.0.322-librca)
 
-Выбрать необходимую версию  -  sdk use use or u <candidate> <version> (Пример - java 8.0.322-librca)
+Выбрать необходимую версию  
+ `sdk use use or u <candidate> <version>` (Пример - java 8.0.322-librca)
 
 
