@@ -22,7 +22,7 @@ https://sdkman.io/
  `sdk use use or u <candidate> <version>` (Пример - java 8.0.322-librca)
 
 
-(место хранения версий джава которые можно выбирать - /Users/dmitry_podkutin/.sdkman/candidates/java)
+`(место хранения версий джава которые можно выбирать - /Users/dmitry_podkutin/.sdkman/candidates/java)`
 
 
 
