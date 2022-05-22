@@ -27,8 +27,9 @@ John Smith | 123-456-789
 Сергеев С.С. | 777-888-999 | Домашний телефон
 John Smith | 123-456-789
 
-<br class="Apple-interchange-newline" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none;">
-
+* Назначение строк – хранить данные
+* Назначение столбцов – хранить структурную информацию
+* Назначение ячеек – хранить атомарное значение
 
 
 </details>
